@@ -4,6 +4,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+
 static GtkWidget *combo;
 static GtkWidget *info;
 
@@ -80,6 +81,9 @@ static void on_refresh(GtkButton *b, gpointer data)
     (void)data;
     scan_drives();
 }
+
+
+/**/
 
 int main(int argc, char **argv)
 {
